@@ -91,40 +91,12 @@ fitness = validation accuracy - 0.02 × (features used / 13)
 | Mutation | random reset, rate 0.3 | keeps exploring new values |
 | Replacement | generational, 2 elites | the best two are never lost |
 
-## System flow
+## System flow and current experiment status
 
-```
- Heart Disease data ──> preprocess (M4) ──> train / validation / test
-                                                 │
-        ┌────────────────────────────────────────┘
-        ▼
- ┌─────────────── GA (ga/) ───────────────┐
- │ random population of 30 chromosomes     │
- │        │                                │
- │        ▼                                │       ┌──────── NN (nn/) ─────────┐
- │  for each chromosome:  decode ──────────┼──────>│ build Network(Config)      │
- │                                         │       │ train on TRAIN (backprop)  │
- │  fitness <── validation accuracy <──────┼───────│ evaluate on VALIDATION     │
- │        │                                │       └────────────────────────────┘
- │  selection → crossover → mutation       │
- │  → replacement (keep 2 best)            │
- │  repeat until 30 generations / no gain  │
- └────────┬────────────────────────────────┘
-          ▼
- best chromosome → final network → TEST accuracy → save model (JSON)
-```
+The current end-to-end flow is shown in `screenshots/hybrid_architecture.svg` and
+in the assembled `final_report.md`. M4 now supplies the stratified, training-only
+preprocessing pipeline in `preprocess.py`.
 
-## Example run (`python main.py`, seed 1)
-
-- 21 generations (stopped after 10 without improvement), 318 networks trained, about 12 s
-- Best: 2 hidden layers [4, 4], sigmoid, lr 0.3, batch 64, 50 epochs
-- Features kept (6 of 13): `cp, thalach, exang, slope, ca, thal`
-- Validation accuracy 0.889, **test accuracy 0.848**
-- Fitness curve: `results/ga_history.png`
-
-The GA kept chest-pain type, maximum heart rate, exercise-induced angina, ST slope,
-vessel count and thallium result. It dropped age, sex, blood pressure, cholesterol,
-fasting blood sugar, resting ECG and `oldpeak`, with no loss in accuracy.
-
-Note: this run uses `temp_data.py` (a minimal loader). The numbers will change once
-M4's `preprocess.py` is plugged in.
+The old example run below was removed because it used the temporary loader and
+its scores are not comparable with the final paired experiment. Use the results
+in `results/experiment_results.csv` and `final_report.md` as the current results.

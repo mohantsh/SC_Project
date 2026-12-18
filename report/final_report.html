@@ -1,0 +1,118 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Hybrid Soft Computing Project</title>
+<style>
+@page { size: A4; margin: 18mm 17mm 19mm; }
+body { font: 10.5pt Arial, sans-serif; color: #202938; line-height: 1.45; }
+h1 { color: #173b68; font-size: 25pt; margin: 0 0 5mm; }
+h2 { color: #173b68; font-size: 16pt; border-bottom: 1px solid #cad5e2; padding-bottom: 2mm; margin-top: 8mm; }
+h3 { color: #315a7d; font-size: 12pt; margin-top: 5mm; }
+p, li { text-align: left; }
+.subtitle { color: #536579; font-size: 13pt; }
+.callout { background: #eef4fa; border-left: 4px solid #386cb0; padding: 3mm 4mm; }
+table { width: 100%; border-collapse: collapse; margin: 3mm 0 5mm; font-size: 9.5pt; }
+th { background: #173b68; color: white; text-align: left; }
+th, td { border: 1px solid #cbd5df; padding: 2.2mm; vertical-align: top; }
+figure { margin: 4mm 0 6mm; text-align: center; page-break-inside: avoid; }
+figure img { max-width: 100%; max-height: 105mm; }
+figcaption { color: #536579; font-size: 9pt; }
+.page { page-break-before: always; }
+.small { font-size: 9pt; color: #536579; }
+</style></head><body>
+<h1>Hybrid Soft Computing System</h1>
+<div class="subtitle">Neural Network with Genetic Algorithm Optimization</div>
+<p><b>Course project · Fall 2026</b></p>
+<h2>Abstract</h2>
+<p>This project builds a feed-forward neural network from scratch and connects it to a
+Genetic Algorithm (GA). The network learns model weights with backpropagation. The GA
+searches discrete architecture and training choices and selects groups of input features.
+We evaluate the hybrid against a fixed neural-network baseline on three paired data splits.</p>
+<div class="callout"><b>Result:</b> the fixed baseline achieved mean test accuracy of
+83.0% ± 1.3 pp; the GA-tuned model achieved 81.5% ± 9.0 pp.
+The GA did not improve mean test accuracy across these three runs. It selected between
+5 and 8 of the 13 original features, and its scores varied more between splits.</div>
+
+<h2>1. Problem and objective</h2>
+<p>Given patient measurements, classify whether the record indicates presence or absence
+of heart disease. The technical objective is to compare a plain neural network with a
+hybrid in which a GA searches network hyperparameters and input-feature groups. This is
+an educational machine-learning experiment and is not a clinical diagnostic tool.</p>
+<figure><img src="screenshots/hybrid_architecture.svg"><figcaption>Figure 1. Data, GA search, neural-network scoring, and final held-out evaluation.</figcaption></figure>
+
+<h2>2. Dataset and preprocessing</h2>
+<p>We use the Cleveland subset of the UCI Heart Disease dataset: 303 records, 13 input
+features, and the <code>num</code> target. The label is converted to binary form: 0 means
+absence; values 1 through 4 mean presence. The UCI repository identifies the task as
+classification and notes missing values. Source: <a href="https://archive.ics.uci.edu/dataset/45/heart+disease">UCI Machine Learning Repository: Heart Disease</a>.</p>
+<p>For each seed, records are stratified into training (212), validation (46), and test
+(45) sets. Continuous missing values are replaced by the training median and categorical
+missing values by the training mode. Continuous measurements are standardized with
+training-only statistics. Categorical inputs are one-hot encoded, producing 28 model
+columns. The 28 columns are grouped by their 13 original features so the GA keeps or
+removes each original feature as a unit. Validation accuracy drives GA fitness; the test
+set is held out from the search.</p>
+
+<h2>3. Neural network</h2>
+<p>The network is implemented with NumPy. Each layer computes an affine transform followed
+by its activation. Hidden layers use a searched activation (ReLU, sigmoid, or tanh); the
+two-class output uses softmax. Training uses mini-batch gradient descent and
+backpropagation with cross-entropy. The network supports evaluation, prediction, and JSON
+save/load.</p>
+<figure><img src="screenshots/nn_training_loss_seed_1.svg"><figcaption>Figure 2. Training and validation loss for the fixed baseline, seed 1.</figcaption></figure>
+
+<h2>4. Genetic Algorithm and integration</h2>
+<p>The GA reuses the design of the Assignment 1 C++ toolbox, ported to Python. Its integer
+chromosome encodes hidden-layer count, neuron counts, activation, learning rate, batch
+size, epoch count, and one binary gene per original input feature. Tournament selection,
+two-point crossover, random-reset mutation, generational replacement, and two elites are
+used. An all-zero feature mask is repaired. Fitness is validation accuracy minus 0.02
+times the fraction of original features selected. The GA selects settings; the neural
+network performs the final prediction.</p>
+
+<h2>5. Experimental setup and results</h2>
+<p>The baseline is a fixed network with one hidden layer of 16 ReLU units, learning rate
+0.01, batch size 16, and 100 epochs. The GA uses a population of 20 and at most 20
+generations. Each method uses the same split within each seed. We report accuracy and F1
+on the held-out test set; three seeds are shown below.</p>
+<table><thead><tr><th>Seed</th><th>Baseline accuracy</th><th>GA accuracy</th><th>Baseline F1</th><th>GA F1</th><th>GA features</th></tr></thead><tbody><tr><td>1</td><td>0.822</td><td>0.733</td><td>0.810</td><td>0.684</td><td>5</td></tr>
+<tr><td>2</td><td>0.844</td><td>0.911</td><td>0.837</td><td>0.900</td><td>8</td></tr>
+<tr><td>3</td><td>0.822</td><td>0.800</td><td>0.818</td><td>0.769</td><td>7</td></tr></tbody></table>
+<table><thead><tr><th>Metric (mean ± standard deviation)</th><th>Fixed NN</th><th>GA-tuned NN</th></tr></thead><tbody>
+<tr><td>Test accuracy</td><td>83.0% ± 1.3 pp</td><td>81.5% ± 9.0 pp</td></tr>
+<tr><td>Test precision</td><td>80.3% ± 1.9 pp</td><td>84.8% ± 9.2 pp</td></tr>
+<tr><td>Test recall</td><td>84.1% ± 2.7 pp</td><td>73.0% ± 12.0 pp</td></tr>
+<tr><td>Test F1</td><td>82.2% ± 1.4 pp</td><td>78.4% ± 10.9 pp</td></tr>
+</tbody></table>
+<figure><img src="screenshots/test_accuracy_comparison.svg"><figcaption>Figure 3. Paired test accuracy across the three seeded splits.</figcaption></figure>
+<figure><img src="screenshots/ga_feature_selection.svg"><figcaption>Figure 4. Number of runs in which the GA selected each original input feature.</figcaption></figure>
+
+<h2>6. Discussion and limitations</h2>
+<p>The GA improved test accuracy in one split and scored below the baseline in two. Its
+mean accuracy was 1.5 percentage points lower, and its test-accuracy standard deviation
+was much higher. The results therefore do not support a claim that this GA setup
+consistently improves generalization. The GA did reduce the input set, but the selected
+features differed across runs. The validation set is small, so its fitness estimates are
+noisy; the search can favor settings that fit one split particularly well. Three splits
+of a 303-record dataset are not enough to establish broad performance. More repeated
+stratified evaluation or nested cross-validation would be needed for a stronger study.</p>
+<p>The reference model is one fixed configuration and was not tuned separately,
+while the GA receives an additional search budget. This comparison tests the current
+GA workflow against that fixed reference; it is not a claim about every possible
+neural-network or GA configuration.</p>
+
+<h2>7. Conclusion</h2>
+<p>The team integrated a from-scratch neural network with a GA that tunes hyperparameters
+and selects original input features. The implementation demonstrates the hybrid search
+workflow and produces reproducible per-seed outputs. In the current three-run comparison,
+the fixed neural network performed slightly better on average and more consistently.
+The results make the comparison useful even though the GA did not win: they show why
+validation design, repeated evaluation, and honest reporting matter.</p>
+
+<h2>Appendix: AI-use disclosure</h2>
+<p>AI assistance helped organize the preprocessing and experiment workflow, review the
+train/validation/test separation, and draft parts of the Member 4 methodology and report.
+The team should review all generated code and text, understand the implementation, and
+add each member's actual AI use before final submission.</p>
+<p class="small">Reproduction command: <code>python experiments.py --population 20 --generations 20 --seeds 1 2 3</code>.<br>
+Detailed per-run metrics: <code>results/experiment_results.csv</code>. Full run records and
+models: <code>results/runs/</code>.</p>
+</body></html>

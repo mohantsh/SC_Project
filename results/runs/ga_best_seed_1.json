@@ -1,0 +1,70 @@
+{
+  "config": {
+    "layer_sizes": [
+      12,
+      8,
+      2
+    ],
+    "hidden_activation": "sigmoid",
+    "output_activation": "softmax",
+    "learning_rate": 0.3,
+    "epochs": 50,
+    "batch_size": 64,
+    "seed": 42
+  },
+  "feature_mask": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+  ],
+  "feature_names": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "genes": [
+    0,
+    1,
+    1,
+    1,
+    4,
+    3,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+  ],
+  "fitness": 0.9270903010033446,
+  "val_accuracy": 0.9347826086956522,
+  "test_accuracy": 0.7333333333333333
+}

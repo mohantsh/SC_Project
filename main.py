@@ -8,7 +8,7 @@
 #       python main.py --population 10 --generations 5     (quick try)
 # Out:  results/best_model.json  trained network (load with Network.load)
 #       results/ga_best.json     best settings + feature mask (for M4's experiments)
-#       results/ga_history.png   best / average fitness per generation
+#       results/ga_history.svg   best / average fitness per generation
 
 import argparse
 import json
@@ -18,26 +18,17 @@ import time
 from ga import (GAConfig, GeneticAlgorithm, TournamentSelection, MultiPointCrossover,
                 RandomResetMutation, GenerationalReplacement)
 from neuro_ga import NeuroGAProblem
-from temp_data import load_data          # TODO(M4): from preprocess import load_heart_data
+from preprocess import load_heart_data
+from plotting import line_chart
 
 RESULTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "results")
 
 
 def plot_history(result, path):
-    import matplotlib
-    matplotlib.use("Agg")
-    import matplotlib.pyplot as plt
-    plt.figure(figsize=(7, 4))
-    plt.plot(result.best_history, marker="o", label="best so far")
-    plt.plot(result.avg_history, marker=".", label="population average")
-    plt.xlabel("Generation")
-    plt.ylabel("Fitness (validation accuracy - feature penalty)")
-    plt.title("GA tuning the neural network")
-    plt.legend()
-    plt.grid(alpha=0.3)
-    plt.tight_layout()
-    plt.savefig(path, dpi=150)
-    plt.close()
+    line_chart(path, [
+        ("Best so far", result.best_history, "#1769aa"),
+        ("Population average", result.avg_history, "#ef6c00"),
+    ], "GA tuning the neural network", "Validation fitness", y_min=0, y_max=1)
 
 
 def main():
@@ -49,7 +40,7 @@ def main():
     os.makedirs(RESULTS, exist_ok=True)
 
     # 1. Data
-    data = load_data()
+    data = load_heart_data(seed=args.seed)
     names = data["feature_names"]
     print(f"Data: {len(data['y_train'])} train, {len(data['y_val'])} validation, "
           f"{len(data['y_test'])} test, {len(names)} features\n")
@@ -87,13 +78,13 @@ def main():
 
     # 5. Save
     net.save(os.path.join(RESULTS, "best_model.json"))
-    with open(os.path.join(RESULTS, "ga_best.json"), "w", encoding="utf-8") as f:
+    with open(os.path.join(RESULTS, "ga_best.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump({"config": net.config.to_dict(), "feature_mask": mask,
                    "feature_names": names, "genes": best.genes,
                    "fitness": best.fitness, "val_accuracy": val_acc,
                    "test_accuracy": test_acc}, f, indent=2)
-    plot_history(result, os.path.join(RESULTS, "ga_history.png"))
-    print(f"\nSaved best_model.json, ga_best.json, ga_history.png to results/")
+    plot_history(result, os.path.join(RESULTS, "ga_history.svg"))
+    print(f"\nSaved best_model.json, ga_best.json, ga_history.svg to results/")
 
 
 if __name__ == "__main__":

@@ -9,16 +9,16 @@ Python + NumPy only.
 nn/config.py       all settings (layer sizes, activations, learning rate...)   M1
 nn/activations.py  relu, sigmoid, tanh, softmax + their derivatives             M1
 nn/layer.py        one layer:  Z = X @ W + b,  A = activation(Z)                M1
-nn/network.py      list of layers + forward()                                   M1
-                   backward, train, evaluate, predict, save, load (to do)       M2
+nn/network.py      layers, forward, backprop, training, evaluation, save/load   M1/M2
 ga/                GA toolbox: Python port of our Assignment 1 C++ toolbox     M3
                    chromosome, config, representation, population,
                    selection, crossover, mutation, replacement, algorithm
 neuro_ga.py        chromosome <-> NN settings + feature mask, fitness, repair  M3
 main.py            GA tunes the NN end to end, saves best model                 M3
-temp_data.py       TEMPORARY Heart Disease loader until M4's preprocess.py      M3
+preprocess.py      Heart Disease cleaning, encoding, scaling and data splits    M4
 data/heart.csv     UCI Heart Disease (Cleveland), 303 patients, 13 features
 report/            report drafts
+experiments.py     paired baseline vs GA-tuned NN comparison                    M4
 demo_m1.py         small example you can run
 tests/             simple checks
 ```
@@ -30,7 +30,8 @@ pip install -r requirements.txt
 python demo_m1.py
 python tests/test_m1_forward.py
 python tests/test_m3_ga.py
-python main.py                     # GA tunes the NN (about 15 seconds)
+python main.py                     # GA tunes the NN
+python experiments.py               # paired runs + report tables/figures
 ```
 
 ## How the other parts connect
@@ -57,8 +58,8 @@ Operators: tournament selection, 2-point crossover, random-reset mutation,
 generational replacement with 2 elites. An all-zero feature mask is infeasible
 and gets repaired (one feature switched back on).
 
-**For M4:** replace `temp_data.load_data` in `main.py` with your loader. It must return
-a dict with `X_train, y_train, X_val, y_val, X_test, y_test, feature_names`.
-If you one-hot encode, also return `groups` (columns of each original feature),
-so the GA drops a whole feature at once. The GA writes `results/ga_best.json`
-(config + feature mask) for the experiments.
+M4 preprocessing returns `X_train, y_train, X_val, y_val, X_test, y_test`, original
+`feature_names`, and `groups` mapping each source feature to its encoded columns.
+The GA drops or keeps a complete source feature at once. `experiments.py` writes
+paired scores to `results/experiment_results.csv`, run snapshots/logs to
+`results/runs/`, and figures to `report/screenshots/`.

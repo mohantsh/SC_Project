@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="540" viewBox="0 0 980 540">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="490.0" y="28" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold">Hybrid Neural Network and Genetic Algorithm</text>
+<rect x="30" y="100" width="210" height="110" rx="10" fill="#eef4fa" stroke="#345" stroke-width="1.4"/>
+<text x="135.0" y="125" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold">Heart data</text>
+<text x="135.0" y="150" text-anchor="middle" font-family="Arial" font-size="12">13 original features</text>
+<text x="135.0" y="169" text-anchor="middle" font-family="Arial" font-size="12">binary disease label</text>
+<rect x="300" y="100" width="250" height="110" rx="10" fill="#e8f5e9" stroke="#345" stroke-width="1.4"/>
+<text x="425.0" y="125" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold">Preprocessing</text>
+<text x="425.0" y="150" text-anchor="middle" font-family="Arial" font-size="12">impute and scale</text>
+<text x="425.0" y="169" text-anchor="middle" font-family="Arial" font-size="12">one-hot encode</text>
+<text x="425.0" y="188" text-anchor="middle" font-family="Arial" font-size="12">train / validation / test</text>
+<rect x="645" y="55" width="285" height="125" rx="10" fill="#fff3e0" stroke="#345" stroke-width="1.4"/>
+<text x="787.5" y="80" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold">Genetic Algorithm</text>
+<text x="787.5" y="105" text-anchor="middle" font-family="Arial" font-size="12">search NN settings</text>
+<text x="787.5" y="124" text-anchor="middle" font-family="Arial" font-size="12">select original features</text>
+<text x="787.5" y="143" text-anchor="middle" font-family="Arial" font-size="12">validation accuracy = fitness</text>
+<rect x="645" y="270" width="285" height="125" rx="10" fill="#e3f2fd" stroke="#345" stroke-width="1.4"/>
+<text x="787.5" y="295" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold">Neural network</text>
+<text x="787.5" y="320" text-anchor="middle" font-family="Arial" font-size="12">build from chromosome</text>
+<text x="787.5" y="339" text-anchor="middle" font-family="Arial" font-size="12">train on training split</text>
+<text x="787.5" y="358" text-anchor="middle" font-family="Arial" font-size="12">score on validation split</text>
+<rect x="300" y="300" width="250" height="95" rx="10" fill="#f3e5f5" stroke="#345" stroke-width="1.4"/>
+<text x="425.0" y="325" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold">Best candidate</text>
+<text x="425.0" y="350" text-anchor="middle" font-family="Arial" font-size="12">retrain selected network</text>
+<text x="425.0" y="369" text-anchor="middle" font-family="Arial" font-size="12">evaluate once on test split</text>
+<rect x="30" y="320" width="210" height="80" rx="10" fill="#fce4ec" stroke="#345" stroke-width="1.4"/>
+<text x="135.0" y="345" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold">Final results</text>
+<text x="135.0" y="370" text-anchor="middle" font-family="Arial" font-size="12">test metrics</text>
+<text x="135.0" y="389" text-anchor="middle" font-family="Arial" font-size="12">feature subset</text>
+<line x1="240" y1="155" x2="300" y2="155" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="550" y1="155" x2="645" y2="117" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="597.5" y="129.0" text-anchor="middle" font-family="Arial" font-size="11">prepared splits</text>
+<line x1="550" y1="180" x2="645" y2="310" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="597.5" y="238.0" text-anchor="middle" font-family="Arial" font-size="11">training data</text>
+<line x1="785" y1="180" x2="785" y2="270" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="785.0" y="218.0" text-anchor="middle" font-family="Arial" font-size="11">candidate configuration</text>
+<line x1="645" y1="335" x2="550" y2="348" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="597.5" y="334.5" text-anchor="middle" font-family="Arial" font-size="11">best settings</text>
+<line x1="300" y1="348" x2="240" y2="360" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="270.0" y="347.0" text-anchor="middle" font-family="Arial" font-size="11">test metrics</text>
+<path d="M 645 365 C 590 470, 960 475, 920 170" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="770" y="465" text-anchor="middle" font-family="Arial" font-size="12" fill="#7c2d12">fitness feedback drives selection, crossover, and mutation</text>
+</svg>

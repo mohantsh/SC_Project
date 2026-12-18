@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440">
+<rect width="100%" height="100%" fill="white"/>
+<text x="380.0" y="28" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold">Paired test accuracy by data split</text>
+<line x1="72" y1="362.0" x2="736" y2="362.0" stroke="#ddd"/>
+<text x="62" y="366.0" text-anchor="end" font-family="Arial" font-size="12">0.0</text>
+<line x1="72" y1="301.2" x2="736" y2="301.2" stroke="#ddd"/>
+<text x="62" y="305.2" text-anchor="end" font-family="Arial" font-size="12">0.2</text>
+<line x1="72" y1="240.4" x2="736" y2="240.4" stroke="#ddd"/>
+<text x="62" y="244.4" text-anchor="end" font-family="Arial" font-size="12">0.4</text>
+<line x1="72" y1="179.6" x2="736" y2="179.6" stroke="#ddd"/>
+<text x="62" y="183.6" text-anchor="end" font-family="Arial" font-size="12">0.6</text>
+<line x1="72" y1="118.8" x2="736" y2="118.8" stroke="#ddd"/>
+<text x="62" y="122.8" text-anchor="end" font-family="Arial" font-size="12">0.8</text>
+<line x1="72" y1="58.0" x2="736" y2="58.0" stroke="#ddd"/>
+<text x="62" y="62.0" text-anchor="end" font-family="Arial" font-size="12">1.0</text>
+<rect x="144.7" y="112.0" width="38.0" height="250.0" fill="#4c78a8"/>
+<text x="163.7" y="107.0" text-anchor="middle" font-family="Arial" font-size="11">0.82</text>
+<rect x="182.7" y="139.1" width="38.0" height="222.9" fill="#f58518"/>
+<text x="201.7" y="134.1" text-anchor="middle" font-family="Arial" font-size="11">0.73</text>
+<text x="182.7" y="384" text-anchor="middle" font-family="Arial" font-size="12">Seed 1</text>
+<rect x="366.0" y="105.3" width="38.0" height="256.7" fill="#4c78a8"/>
+<text x="385.0" y="100.3" text-anchor="middle" font-family="Arial" font-size="11">0.84</text>
+<rect x="404.0" y="85.0" width="38.0" height="277.0" fill="#f58518"/>
+<text x="423.0" y="80.0" text-anchor="middle" font-family="Arial" font-size="11">0.91</text>
+<text x="404.0" y="384" text-anchor="middle" font-family="Arial" font-size="12">Seed 2</text>
+<rect x="587.3" y="112.0" width="38.0" height="250.0" fill="#4c78a8"/>
+<text x="606.3" y="107.0" text-anchor="middle" font-family="Arial" font-size="11">0.82</text>
+<rect x="625.3" y="118.8" width="38.0" height="243.2" fill="#f58518"/>
+<text x="644.3" y="113.8" text-anchor="middle" font-family="Arial" font-size="11">0.80</text>
+<text x="625.3" y="384" text-anchor="middle" font-family="Arial" font-size="12">Seed 3</text>
+<rect x="490" y="412" width="12" height="12" fill="#4c78a8"/>
+<text x="508" y="422" font-family="Arial" font-size="12">Plain NN</text>
+<rect x="590" y="412" width="12" height="12" fill="#f58518"/>
+<text x="608" y="422" font-family="Arial" font-size="12">GA-tuned NN</text>
+</svg>
