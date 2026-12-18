@@ -218,7 +218,7 @@ class Network:
                 "config": self.config.to_dict(),
                 "weights": self.get_weights()
             }
-            with open(path, "w", encoding="utf-8") as file:
+            with open(path, "w", encoding="utf-8", newline="\n") as file:
                 json.dump(data, file, indent=4)
     
     @staticmethod

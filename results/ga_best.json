@@ -1,32 +1,31 @@
 {
   "config": {
     "layer_sizes": [
-      6,
-      4,
-      4,
+      17,
+      8,
       2
     ],
-    "hidden_activation": "sigmoid",
+    "hidden_activation": "tanh",
     "output_activation": "softmax",
-    "learning_rate": 0.3,
-    "epochs": 50,
-    "batch_size": 64,
+    "learning_rate": 0.1,
+    "epochs": 100,
+    "batch_size": 8,
     "seed": 42
   },
   "feature_mask": [
     0,
-    0,
     1,
-    0,
-    0,
+    1,
     0,
     0,
     1,
     1,
+    1,
     0,
     1,
+    0,
     1,
-    1
+    0
   ],
   "feature_names": [
     "age",
@@ -44,28 +43,28 @@
     "thal"
   ],
   "genes": [
-    1,
-    0,
     0,
     1,
-    4,
+    2,
+    2,
     3,
-    1,
     0,
-    0,
-    1,
-    0,
-    0,
-    0,
+    2,
     0,
     1,
     1,
     0,
+    0,
     1,
     1,
-    1
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
   ],
-  "fitness": 0.8796581196581196,
-  "val_accuracy": 0.8888888888888888,
-  "test_accuracy": 0.8478260869565217
+  "fitness": 0.9240133779264215,
+  "val_accuracy": 0.9347826086956522,
+  "test_accuracy": 0.8
 }

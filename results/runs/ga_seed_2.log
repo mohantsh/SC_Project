@@ -1,0 +1,23 @@
+Data: 212 train, 46 validation, 45 test, 13 features
+
+gen   1  best=0.8573  avg=0.7882
+gen   2  best=0.8573  avg=0.8135
+gen   3  best=0.8573  avg=0.8327
+gen   4  best=0.8573  avg=0.8468
+gen   5  best=0.8573  avg=0.8474
+gen   6  best=0.8573  avg=0.8486
+gen   7  best=0.8573  avg=0.8455
+gen   8  best=0.8573  avg=0.8530
+gen   9  best=0.8573  avg=0.8518
+gen  10  best=0.8573  avg=0.8485
+
+GA done in 4s: 10 generations, 97 networks trained
+
+Best chromosome: [1, 3, 1, 2, 1, 1, 0, 0, 0, 1, 0, 0, 1, 0, 1, 1, 1, 1, 1, 1]  (fitness 0.8573)
+layers [20, 32, 8, 2], tanh, lr 0.01, batch 16, epochs 20
+features (8/13): cp, fbs, thalach, exang, oldpeak, slope, ca, thal
+
+Validation accuracy: 0.8696
+Test accuracy:       0.9111
+
+Saved best_model.json, ga_best.json, ga_history.svg to results/

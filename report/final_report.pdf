@@ -1,0 +1,230 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 3
+/Kids [ 7 0 R 9 0 R 11 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+>>
+endobj
+6 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+>>
+endobj
+7 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 4 0 R
+/F2 5 0 R
+/F3 6 0 R
+>>
+>>
+/MediaBox [ 0.0 0.0 595.28 841.89 ]
+/Parent 2 0 R
+/Contents 8 0 R
+>>
+endobj
+8 0 obj
+<<
+/Length 3892
+>>
+stream
+0.10 0.23 0.39 rg
+BT /F2 21 Tf 1 0 0 1 52 790.00 Tm (Hybrid Soft Computing System) Tj ET
+0.72 0.79 0.87 RG 0.6 w 52 786.00 m 543.28 786.00 l S 0.10 0.23 0.39 rg
+BT /F1 10 Tf 1 0 0 1 52 742.55 Tm (Neural Network with Genetic Algorithm Optimization  -  Course Project  -  Fall 2026) Tj ET
+BT /F2 15 Tf 1 0 0 1 52 719.05 Tm (Abstract) Tj ET
+0.72 0.79 0.87 RG 0.6 w 52 715.05 m 543.28 715.05 l S 0.10 0.23 0.39 rg
+BT /F1 10 Tf 1 0 0 1 52 682.30 Tm (This project builds a feed-forward neural network from scratch and connects it to a) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 663.80 Tm (Genetic Algorithm \(GA\). The network learns model weights with backpropagation. The GA) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 645.30 Tm (searches discrete architecture and training choices and selects groups of input features.) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 626.80 Tm (Across three paired splits, the fixed baseline mean test accuracy was 83.0% +/- 1.3 pp;) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 608.30 Tm (the GA-tuned model achieved 81.5% +/- 9.0 pp. The GA did not improve the mean test) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 589.80 Tm (accuracy in this experiment.) Tj ET
+BT /F2 15 Tf 1 0 0 1 52 566.30 Tm (Problem and dataset) Tj ET
+0.72 0.79 0.87 RG 0.6 w 52 562.30 m 543.28 562.30 l S 0.10 0.23 0.39 rg
+BT /F1 10 Tf 1 0 0 1 52 529.55 Tm (The task is binary classification on the Cleveland subset of the UCI Heart Disease) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 511.05 Tm (dataset: 303 records, 13 original inputs, and a target mapped to absence \(num=0\) or) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 492.55 Tm (presence \(num>0\). UCI identifies it as a classification dataset and notes missing values.) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 474.05 Tm (Source: [Figure: UCI Machine Learning Repository: Heart Disease - see) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 455.55 Tm (report/screenshots/].) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 432.05 Tm (Each seed creates stratified training, validation, and test partitions of 212, 46, and 45) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 413.55 Tm (records. Continuous missing values use the training median; categorical missing values use) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 395.05 Tm (the training mode. Continuous measurements use training-only standardization. Categorical) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 376.55 Tm (inputs are one-hot encoded to 28 model columns, grouped under their 13 original features) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 358.05 Tm (for GA feature selection. The validation set determines GA fitness. The test set is held) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 339.55 Tm (out from model search.) Tj ET
+BT /F2 15 Tf 1 0 0 1 52 316.05 Tm (Model and GA) Tj ET
+0.72 0.79 0.87 RG 0.6 w 52 312.05 m 543.28 312.05 l S 0.10 0.23 0.39 rg
+BT /F1 10 Tf 1 0 0 1 52 279.30 Tm (The NumPy neural network uses affine layers, hidden ReLU/sigmoid/tanh activations, softmax) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 260.80 Tm (output, mini-batch gradient descent, and backpropagation with cross-entropy. It supports) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 242.30 Tm (evaluation, prediction, and JSON save/load.) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 218.80 Tm (The GA reuses the design of the Assignment 1 C++ toolbox, ported to Python. Its integer) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 200.30 Tm (chromosome encodes architecture, activation, learning rate, batch size, epoch count, and a) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 181.80 Tm (binary mask over the 13 original features. Operators are tournament selection, two-point) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 163.30 Tm (crossover, random-reset mutation, generational replacement, and two elites. Fitness is) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 144.80 Tm (validation accuracy minus 0.02 times the share of original features selected. The neural) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 126.30 Tm (network performs prediction; GA searches its settings.) Tj ET
+BT /F2 15 Tf 1 0 0 1 52 102.80 Tm (Results) Tj ET
+0.72 0.79 0.87 RG 0.6 w 52 98.80 m 543.28 98.80 l S 0.10 0.23 0.39 rg
+endstream
+endobj
+9 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 4 0 R
+/F2 5 0 R
+/F3 6 0 R
+>>
+>>
+/MediaBox [ 0.0 0.0 595.28 841.89 ]
+/Parent 2 0 R
+/Contents 10 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 4084
+>>
+stream
+0.10 0.23 0.39 rg
+BT /F1 10 Tf 1 0 0 1 52 790.00 Tm (The fixed baseline uses one hidden layer with 16 ReLU units, learning rate 0.01, batch) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 771.50 Tm (size 16, and 100 epochs. GA settings: population 20, at most 20 generations.) Tj ET
+BT /F3 8.5 Tf 1 0 0 1 52 748.00 Tm (| Seed | Baseline accuracy | GA accuracy | Baseline F1 | GA F1 | GA features |) Tj ET
+BT /F3 8.5 Tf 1 0 0 1 52 732.67 Tm (| 1 | 0.822 | 0.733 | 0.810 | 0.684 | 5/13 |) Tj ET
+BT /F3 8.5 Tf 1 0 0 1 52 717.35 Tm (| 2 | 0.844 | 0.911 | 0.837 | 0.900 | 8/13 |) Tj ET
+BT /F3 8.5 Tf 1 0 0 1 52 702.02 Tm (| 3 | 0.822 | 0.800 | 0.818 | 0.769 | 7/13 |) Tj ET
+BT /F3 8.5 Tf 1 0 0 1 52 681.70 Tm (| Metric | Fixed NN mean +/- SD | GA-tuned NN mean +/- SD |) Tj ET
+BT /F3 8.5 Tf 1 0 0 1 52 666.37 Tm (| Test accuracy | 83.0% +/- 1.3 pp | 81.5% +/- 9.0 pp |) Tj ET
+BT /F3 8.5 Tf 1 0 0 1 52 651.05 Tm (| Test precision | 80.3% +/- 1.9 pp | 84.8% +/- 9.2 pp |) Tj ET
+BT /F3 8.5 Tf 1 0 0 1 52 635.72 Tm (| Test recall | 84.1% +/- 2.7 pp | 73.0% +/- 12.0 pp |) Tj ET
+BT /F3 8.5 Tf 1 0 0 1 52 620.40 Tm (| Test F1 | 82.2% +/- 1.4 pp | 78.4% +/- 10.9 pp |) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 600.07 Tm ([Figure: Test accuracy across splits - see report/screenshots/]) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 576.57 Tm ([Figure: GA feature selections - see report/screenshots/]) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 553.07 Tm ([Figure: Hybrid architecture - see report/screenshots/]) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 529.57 Tm ([Figure: Baseline training loss, seed 1 - see report/screenshots/]) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 506.07 Tm (The GA improved accuracy in one split and scored below the baseline in two. Its mean) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 487.57 Tm (accuracy was 1.5 percentage points lower, with higher variation. The results do not) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 469.07 Tm (support a claim of consistent improvement. The dataset and test sets are small, and three) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 450.57 Tm (runs are limited evidence; stronger evaluation would require more repeated stratified) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 432.07 Tm (splits or nested cross-validation. The baseline is one fixed configuration rather than a) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 413.57 Tm (separately tuned model, while the GA receives an additional search budget.) Tj ET
+BT /F2 15 Tf 1 0 0 1 52 390.07 Tm (Conclusion) Tj ET
+0.72 0.79 0.87 RG 0.6 w 52 386.07 m 543.28 386.07 l S 0.10 0.23 0.39 rg
+BT /F1 10 Tf 1 0 0 1 52 353.32 Tm (The project demonstrates an integrated GA and neural-network workflow. In the current) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 334.82 Tm (comparison, a fixed network performed slightly better on average and more consistently.) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 316.32 Tm (All per-run outputs are retained in results/ for review and reproduction.) Tj ET
+BT /F2 15 Tf 1 0 0 1 52 292.82 Tm (Team task split) Tj ET
+0.72 0.79 0.87 RG 0.6 w 52 288.82 m 543.28 288.82 l S 0.10 0.23 0.39 rg
+BT /F3 8.5 Tf 1 0 0 1 52 256.07 Tm (| Member | Assigned work |) Tj ET
+BT /F3 8.5 Tf 1 0 0 1 52 240.75 Tm (| M1 | Network architecture, configuration, initialization, forward propagation and) Tj ET
+BT /F3 8.5 Tf 1 0 0 1 52 225.42 Tm (activations |) Tj ET
+BT /F3 8.5 Tf 1 0 0 1 52 210.10 Tm (| M2 | Backpropagation, losses, training, evaluation, prediction, saving/loading and) Tj ET
+BT /F3 8.5 Tf 1 0 0 1 52 194.77 Tm (gradient check |) Tj ET
+BT /F3 8.5 Tf 1 0 0 1 52 179.45 Tm (| M3 | Adapt the Assignment 1 GA toolbox, encode settings/features, define fitness/operators) Tj ET
+BT /F3 8.5 Tf 1 0 0 1 52 164.12 Tm (and integrate the hybrid |) Tj ET
+BT /F3 8.5 Tf 1 0 0 1 52 148.80 Tm (| M4 | Select the application/dataset, preprocess and split data, compare plain and GA-tuned) Tj ET
+BT /F3 8.5 Tf 1 0 0 1 52 133.47 Tm (NN, prepare screenshots, assemble report/appendix and ZIP |) Tj ET
+BT /F3 8.5 Tf 1 0 0 1 52 118.15 Tm (| All | Understand the complete implementation and provide an AI-use entry |) Tj ET
+BT /F2 15 Tf 1 0 0 1 52 97.82 Tm (AI-use disclosure) Tj ET
+0.72 0.79 0.87 RG 0.6 w 52 93.82 m 543.28 93.82 l S 0.10 0.23 0.39 rg
+endstream
+endobj
+11 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 4 0 R
+/F2 5 0 R
+/F3 6 0 R
+>>
+>>
+/MediaBox [ 0.0 0.0 595.28 841.89 ]
+/Parent 2 0 R
+/Contents 12 0 R
+>>
+endobj
+12 0 obj
+<<
+/Length 1977
+>>
+stream
+0.10 0.23 0.39 rg
+BT /F2 12 Tf 1 0 0 1 52 790.00 Tm (Initial M4 plan before implementation assistance) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 760.60 Tm (The team task split assigned M4 to choose and justify the dataset, preprocess it, create) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 742.10 Tm (training/validation/test splits, compare the plain NN with the GA-tuned NN, capture runs,) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 723.60 Tm (assemble report sections, collect AI-use entries, and package the submission. The project) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 705.10 Tm (already contained the Cleveland Heart Disease CSV and a temporary loader, so the) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 686.60 Tm (implementation plan was to replace that loader and keep the expected data interface.) Tj ET
+BT /F2 12 Tf 1 0 0 1 52 663.10 Tm (M4 AI use and prompts) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 633.70 Tm (AI assistance was used incrementally to interpret the assigned M4 tasks, implement the) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 615.20 Tm (preprocessing and comparison workflow, review data leakage and results, and assemble the) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 596.70 Tm (report. The English translations of prompts used in this conversation are: How can we do) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 578.20 Tm (this work?; Please complete these M4 tasks; Review the work and verify that everything is) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 559.70 Tm (correct; and Try exporting the PDF again, omit the footer, and follow the project) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 541.20 Tm (requirements and task split. The original Arabic wording is in ai_usage_appendix_m4.md.) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 517.70 Tm (M1, M2 and M3 should each add their own initial design, AI-use description, and actual) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 499.20 Tm (prompts. Do not submit this appendix as complete until those entries are collected.) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 475.70 Tm (Reproduce with: python experiments.py --population 20 --generations 20 --seeds 1 2 3.) Tj ET
+endstream
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000126 00000 n 
+0000000175 00000 n 
+0000000272 00000 n 
+0000000374 00000 n 
+0000000469 00000 n 
+0000000627 00000 n 
+0000004571 00000 n 
+0000004730 00000 n 
+0000008867 00000 n 
+0000009027 00000 n 
+trailer
+<<
+/Size 13
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+11057
+%%EOF

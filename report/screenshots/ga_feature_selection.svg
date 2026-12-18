@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="490" viewBox="0 0 760 490">
+<rect width="100%" height="100%" fill="white"/>
+<text x="380.0" y="28" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold">Features selected by the GA</text>
+<text x="140" y="68" text-anchor="end" font-family="Arial" font-size="12">age</text>
+<rect x="150" y="52" width="0.0" height="20" fill="#386cb0"/>
+<text x="156.0" y="67" font-family="Arial" font-size="12">0</text>
+<text x="140" y="98" text-anchor="end" font-family="Arial" font-size="12">sex</text>
+<rect x="150" y="82" width="191.7" height="20" fill="#386cb0"/>
+<text x="347.7" y="97" font-family="Arial" font-size="12">1</text>
+<text x="140" y="128" text-anchor="end" font-family="Arial" font-size="12">trestbps</text>
+<rect x="150" y="112" width="191.7" height="20" fill="#386cb0"/>
+<text x="347.7" y="127" font-family="Arial" font-size="12">1</text>
+<text x="140" y="158" text-anchor="end" font-family="Arial" font-size="12">chol</text>
+<rect x="150" y="142" width="191.7" height="20" fill="#386cb0"/>
+<text x="347.7" y="157" font-family="Arial" font-size="12">1</text>
+<text x="140" y="188" text-anchor="end" font-family="Arial" font-size="12">restecg</text>
+<rect x="150" y="172" width="191.7" height="20" fill="#386cb0"/>
+<text x="347.7" y="187" font-family="Arial" font-size="12">1</text>
+<text x="140" y="218" text-anchor="end" font-family="Arial" font-size="12">slope</text>
+<rect x="150" y="202" width="191.7" height="20" fill="#386cb0"/>
+<text x="347.7" y="217" font-family="Arial" font-size="12">1</text>
+<text x="140" y="248" text-anchor="end" font-family="Arial" font-size="12">thal</text>
+<rect x="150" y="232" width="191.7" height="20" fill="#386cb0"/>
+<text x="347.7" y="247" font-family="Arial" font-size="12">1</text>
+<text x="140" y="278" text-anchor="end" font-family="Arial" font-size="12">fbs</text>
+<rect x="150" y="262" width="383.3" height="20" fill="#386cb0"/>
+<text x="539.3" y="277" font-family="Arial" font-size="12">2</text>
+<text x="140" y="308" text-anchor="end" font-family="Arial" font-size="12">oldpeak</text>
+<rect x="150" y="292" width="383.3" height="20" fill="#386cb0"/>
+<text x="539.3" y="307" font-family="Arial" font-size="12">2</text>
+<text x="140" y="338" text-anchor="end" font-family="Arial" font-size="12">thalach</text>
+<rect x="150" y="322" width="383.3" height="20" fill="#386cb0"/>
+<text x="539.3" y="337" font-family="Arial" font-size="12">2</text>
+<text x="140" y="368" text-anchor="end" font-family="Arial" font-size="12">exang</text>
+<rect x="150" y="352" width="383.3" height="20" fill="#386cb0"/>
+<text x="539.3" y="367" font-family="Arial" font-size="12">2</text>
+<text x="140" y="398" text-anchor="end" font-family="Arial" font-size="12">cp</text>
+<rect x="150" y="382" width="575.0" height="20" fill="#386cb0"/>
+<text x="731.0" y="397" font-family="Arial" font-size="12">3</text>
+<text x="140" y="428" text-anchor="end" font-family="Arial" font-size="12">ca</text>
+<rect x="150" y="412" width="575.0" height="20" fill="#386cb0"/>
+<text x="731.0" y="427" font-family="Arial" font-size="12">3</text>
+<text x="437.5" y="482" text-anchor="middle" font-family="Arial" font-size="13">Runs selecting feature (out of 3)</text>
+</svg>

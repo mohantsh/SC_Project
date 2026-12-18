@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440">
+<rect width="100%" height="100%" fill="white"/>
+<text x="380.0" y="28" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold">GA tuning the neural network</text>
+<line x1="72" y1="368.0" x2="736" y2="368.0" stroke="#ddd"/>
+<text x="62" y="372.0" text-anchor="end" font-family="Arial" font-size="12">0.00</text>
+<line x1="72" y1="305.6" x2="736" y2="305.6" stroke="#ddd"/>
+<text x="62" y="309.6" text-anchor="end" font-family="Arial" font-size="12">0.20</text>
+<line x1="72" y1="243.2" x2="736" y2="243.2" stroke="#ddd"/>
+<text x="62" y="247.2" text-anchor="end" font-family="Arial" font-size="12">0.40</text>
+<line x1="72" y1="180.8" x2="736" y2="180.8" stroke="#ddd"/>
+<text x="62" y="184.8" text-anchor="end" font-family="Arial" font-size="12">0.60</text>
+<line x1="72" y1="118.4" x2="736" y2="118.4" stroke="#ddd"/>
+<text x="62" y="122.4" text-anchor="end" font-family="Arial" font-size="12">0.80</text>
+<line x1="72" y1="56.0" x2="736" y2="56.0" stroke="#ddd"/>
+<text x="62" y="60.0" text-anchor="end" font-family="Arial" font-size="12">1.00</text>
+<circle cx="72.0" cy="100.5" r="3" fill="#1769aa"/>
+<circle cx="138.4" cy="100.5" r="3" fill="#1769aa"/>
+<circle cx="204.8" cy="100.5" r="3" fill="#1769aa"/>
+<circle cx="271.2" cy="100.5" r="3" fill="#1769aa"/>
+<circle cx="337.6" cy="100.5" r="3" fill="#1769aa"/>
+<circle cx="404.0" cy="100.5" r="3" fill="#1769aa"/>
+<circle cx="470.4" cy="100.5" r="3" fill="#1769aa"/>
+<circle cx="536.8" cy="100.5" r="3" fill="#1769aa"/>
+<circle cx="603.2" cy="100.5" r="3" fill="#1769aa"/>
+<circle cx="669.6" cy="100.5" r="3" fill="#1769aa"/>
+<circle cx="736.0" cy="100.5" r="3" fill="#1769aa"/>
+<polyline points="72.0,100.5 138.4,100.5 204.8,100.5 271.2,100.5 337.6,100.5 404.0,100.5 470.4,100.5 536.8,100.5 603.2,100.5 669.6,100.5 736.0,100.5" fill="none" stroke="#1769aa" stroke-width="2.5"/>
+<line x1="72" y1="415" x2="96" y2="415" stroke="#1769aa" stroke-width="3"/>
+<text x="102" y="419" font-family="Arial" font-size="12">Best so far</text>
+<circle cx="72.0" cy="143.8" r="3" fill="#ef6c00"/>
+<circle cx="138.4" cy="122.1" r="3" fill="#ef6c00"/>
+<circle cx="204.8" cy="114.2" r="3" fill="#ef6c00"/>
+<circle cx="271.2" cy="108.2" r="3" fill="#ef6c00"/>
+<circle cx="337.6" cy="103.8" r="3" fill="#ef6c00"/>
+<circle cx="404.0" cy="103.6" r="3" fill="#ef6c00"/>
+<circle cx="470.4" cy="103.2" r="3" fill="#ef6c00"/>
+<circle cx="536.8" cy="104.2" r="3" fill="#ef6c00"/>
+<circle cx="603.2" cy="101.9" r="3" fill="#ef6c00"/>
+<circle cx="669.6" cy="102.2" r="3" fill="#ef6c00"/>
+<circle cx="736.0" cy="103.3" r="3" fill="#ef6c00"/>
+<polyline points="72.0,143.8 138.4,122.1 204.8,114.2 271.2,108.2 337.6,103.8 404.0,103.6 470.4,103.2 536.8,104.2 603.2,101.9 669.6,102.2 736.0,103.3" fill="none" stroke="#ef6c00" stroke-width="2.5"/>
+<line x1="262" y1="415" x2="286" y2="415" stroke="#ef6c00" stroke-width="3"/>
+<text x="292" y="419" font-family="Arial" font-size="12">Population average</text>
+<text x="18" y="212.0" transform="rotate(-90 18 212.0)" text-anchor="middle" font-family="Arial" font-size="13">Validation fitness</text>
+<text x="404.0" y="435" text-anchor="middle" font-family="Arial" font-size="13">Generation</text>
+</svg>

@@ -1,0 +1,245 @@
+{
+  "dataset": "Cleveland Heart Disease",
+  "positive_class": "disease (num > 0)",
+  "population": 20,
+  "generations": 20,
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "rows": [
+    {
+      "seed": 1,
+      "train_n": 212,
+      "validation_n": 46,
+      "test_n": 45,
+      "baseline_accuracy": 0.8222222222222222,
+      "baseline_precision": 0.8095238095238095,
+      "baseline_recall": 0.8095238095238095,
+      "baseline_f1": 0.8095238095238095,
+      "ga_accuracy": 0.7333333333333333,
+      "ga_precision": 0.7647058823529411,
+      "ga_recall": 0.6190476190476191,
+      "ga_f1": 0.6842105263157895,
+      "baseline_confusion": {
+        "tn": 20,
+        "fp": 4,
+        "fn": 4,
+        "tp": 17
+      },
+      "ga_confusion": {
+        "tn": 20,
+        "fp": 4,
+        "fn": 8,
+        "tp": 13
+      },
+      "selected_feature_count": 5,
+      "selected_features": [
+        "cp",
+        "trestbps",
+        "chol",
+        "exang",
+        "ca"
+      ],
+      "feature_names": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal"
+      ],
+      "best_config": {
+        "layer_sizes": [
+          12,
+          8,
+          2
+        ],
+        "hidden_activation": "sigmoid",
+        "output_activation": "softmax",
+        "learning_rate": 0.3,
+        "epochs": 50,
+        "batch_size": 64,
+        "seed": 42
+      },
+      "ga_validation_accuracy": 0.9347826086956522,
+      "ga_fitness": 0.9270903010033446
+    },
+    {
+      "seed": 2,
+      "train_n": 212,
+      "validation_n": 46,
+      "test_n": 45,
+      "baseline_accuracy": 0.8444444444444444,
+      "baseline_precision": 0.8181818181818182,
+      "baseline_recall": 0.8571428571428571,
+      "baseline_f1": 0.8372093023255814,
+      "ga_accuracy": 0.9111111111111111,
+      "ga_precision": 0.9473684210526315,
+      "ga_recall": 0.8571428571428571,
+      "ga_f1": 0.9,
+      "baseline_confusion": {
+        "tn": 20,
+        "fp": 4,
+        "fn": 3,
+        "tp": 18
+      },
+      "ga_confusion": {
+        "tn": 23,
+        "fp": 1,
+        "fn": 3,
+        "tp": 18
+      },
+      "selected_feature_count": 8,
+      "selected_features": [
+        "cp",
+        "fbs",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal"
+      ],
+      "feature_names": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal"
+      ],
+      "best_config": {
+        "layer_sizes": [
+          20,
+          32,
+          8,
+          2
+        ],
+        "hidden_activation": "tanh",
+        "output_activation": "softmax",
+        "learning_rate": 0.01,
+        "epochs": 20,
+        "batch_size": 16,
+        "seed": 42
+      },
+      "ga_validation_accuracy": 0.8695652173913043,
+      "ga_fitness": 0.857257525083612
+    },
+    {
+      "seed": 3,
+      "train_n": 212,
+      "validation_n": 46,
+      "test_n": 45,
+      "baseline_accuracy": 0.8222222222222222,
+      "baseline_precision": 0.782608695652174,
+      "baseline_recall": 0.8571428571428571,
+      "baseline_f1": 0.8181818181818182,
+      "ga_accuracy": 0.8,
+      "ga_precision": 0.8333333333333334,
+      "ga_recall": 0.7142857142857143,
+      "ga_f1": 0.7692307692307692,
+      "baseline_confusion": {
+        "tn": 19,
+        "fp": 5,
+        "fn": 3,
+        "tp": 18
+      },
+      "ga_confusion": {
+        "tn": 21,
+        "fp": 3,
+        "fn": 6,
+        "tp": 15
+      },
+      "selected_feature_count": 7,
+      "selected_features": [
+        "sex",
+        "cp",
+        "fbs",
+        "restecg",
+        "thalach",
+        "oldpeak",
+        "ca"
+      ],
+      "feature_names": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal"
+      ],
+      "best_config": {
+        "layer_sizes": [
+          17,
+          8,
+          2
+        ],
+        "hidden_activation": "tanh",
+        "output_activation": "softmax",
+        "learning_rate": 0.1,
+        "epochs": 100,
+        "batch_size": 8,
+        "seed": 42
+      },
+      "ga_validation_accuracy": 0.9347826086956522,
+      "ga_fitness": 0.9240133779264215
+    }
+  ],
+  "summary": {
+    "baseline_accuracy": {
+      "mean": 0.8296296296296296,
+      "std": 0.012830005981991702
+    },
+    "baseline_precision": {
+      "mean": 0.8034381077859338,
+      "std": 0.018550972639165265
+    },
+    "baseline_recall": {
+      "mean": 0.8412698412698413,
+      "std": 0.027492869961410715
+    },
+    "baseline_f1": {
+      "mean": 0.8216383100104031,
+      "std": 0.014162702063520445
+    },
+    "ga_accuracy": {
+      "mean": 0.8148148148148149,
+      "std": 0.08981004187394179
+    },
+    "ga_precision": {
+      "mean": 0.848469212246302,
+      "std": 0.09226712244296453
+    },
+    "ga_recall": {
+      "mean": 0.7301587301587302,
+      "std": 0.1198386418296944
+    },
+    "ga_f1": {
+      "mean": 0.784480431848853,
+      "std": 0.10869999262052037
+    }
+  }
+}
